@@ -1,0 +1,25 @@
+{
+  "data_root": "C:\\Users\\ADMIN\\Downloads\\elpv-dataset-master",
+  "image_dir": "C:\\Users\\ADMIN\\Downloads\\elpv-dataset-master\\src\\elpv_dataset\\data\\images",
+  "label_file": "C:\\Users\\ADMIN\\Downloads\\elpv-dataset-master\\src\\elpv_dataset\\data\\labels.csv",
+  "total_images_in_selected_tree": 2624,
+  "annotation_rows": 2624,
+  "matched_images": 2624,
+  "valid_labeled_images": 2624,
+  "missing_image_annotations": 0,
+  "corrupt_images": 0,
+  "unmatched_labels": [],
+  "corrupt_image_paths": [],
+  "defect_probability_counts": {
+    "0.0": 1508,
+    "0.3333333333333333": 295,
+    "0.6666666666666666": 106,
+    "1.0": 715
+  },
+  "module_type_counts": {
+    "mono": 1074,
+    "poly": 1550
+  },
+  "available_defect_categories": [],
+  "note": "ELPV provides continuous defect-probability scores and mono/poly module type; it does not provide named defect categories or severity ground truth."
+}

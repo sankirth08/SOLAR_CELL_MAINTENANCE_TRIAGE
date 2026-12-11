@@ -1,0 +1,32 @@
+{
+  "mae": 0.1639272839047823,
+  "accuracy": 0.883248730964467,
+  "precision": 0.8979591836734694,
+  "recall": 0.7096774193548387,
+  "f1": 0.7927927927927928,
+  "confusion_matrix": [
+    [
+      260,
+      10
+    ],
+    [
+      36,
+      88
+    ]
+  ],
+  "roc_auc": 0.922879330943847,
+  "recall_at_top_fraction": 0.6209677419354839,
+  "top_fraction": 0.2,
+  "label_threshold": 0.5,
+  "ece_soft": 0.026143345659478158,
+  "n_samples": 394,
+  "threshold_note": "Binary metrics treat ELPV scores >= threshold as positive; the original labels are soft probabilities.",
+  "device": "cpu",
+  "architecture": "EfficientNet-B0",
+  "train_samples": 1836,
+  "validation_samples": 394,
+  "test_samples": 394,
+  "best_epoch": 8,
+  "best_validation_loss": 0.303543838262558,
+  "split_note": "Deterministic stratified image-level split. Dataset does not expose module IDs, so module-level independence cannot be guaranteed."
+}
